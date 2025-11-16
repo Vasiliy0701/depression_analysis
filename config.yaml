@@ -1,0 +1,10 @@
+data:
+  raw_path: "data/raw/"
+  processed_path: "data/processed/"
+  
+preprocessing:
+  test_size: 0.2
+  random_state: 42
+  
+models:
+  save_path: "models/"
