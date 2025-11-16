@@ -68,7 +68,7 @@ streamlit run app.py
 
 ## 👥 Разработчик
 
-[Ваше имя]
+Vasiliy Ponomarev
 
 ## 📄 Лицензия
 
